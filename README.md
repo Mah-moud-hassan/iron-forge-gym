@@ -39,7 +39,25 @@ iron-forge-gym/
 
 ## How to run
 
-**Easy way (Windows):** double-click `START_GYM.bat`.
+First get the project on your PC, either way:
+
+**Option 1 — Download ZIP:** on the GitHub page click the green
+**Code** button, then **Download ZIP**. Extract the zip, then open
+the extracted `iron-forge-gym` folder.
+
+**Option 2 — Clone with Git:**
+
+```bash
+git clone https://github.com/Mah-moud-hassan/iron-forge-gym.git
+cd iron-forge-gym
+```
+
+Then run it:
+
+**Easy way (Windows):** double-click `START_GYM.bat` inside the
+project folder. It installs the requirements, starts the server,
+and opens the site in your browser. Keep its window open while
+using the site.
 
 **Manual way:**
 
