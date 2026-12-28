@@ -1,0 +1,133 @@
+/* IRON FORGE — Design B: Dark Sporty Energy (black + vivid gold) */
+:root{
+  --bg:#111111;
+  --bg-soft:#1a1a1a;
+  --card:#1c1c1c;
+  --gold:#ffc400;
+  --gold-dark:#e0a800;
+  --text:#ffffff;
+  --muted:#a8a8a8;
+  --border:#2c2c2c;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:"Segoe UI",Arial,Helvetica,sans-serif;
+  background:var(--bg);
+  color:var(--text);
+}
+a{text-decoration:none;color:inherit}
+
+/* ---------- Top bar ---------- */
+.topbar{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:16px 6vw;background:#000;border-bottom:3px solid var(--gold);
+  position:sticky;top:0;z-index:10;
+}
+.logo{font-weight:900;font-style:italic;font-size:1.35rem;letter-spacing:1px}
+.logo span{color:var(--gold)}
+.logo.small{font-size:1.05rem}
+.topbar nav{display:flex;gap:28px}
+.topbar nav a{
+  font-weight:800;font-style:italic;text-transform:uppercase;
+  font-size:.92rem;letter-spacing:1px;color:#ddd;padding:4px 2px;
+  border-bottom:3px solid transparent;transition:.2s;
+}
+.topbar nav a:hover{color:var(--gold)}
+.topbar nav a.active{color:var(--gold);border-bottom-color:var(--gold)}
+
+/* ---------- Hero / page heads ---------- */
+.hero{
+  padding:84px 6vw 72px;
+  background:
+    linear-gradient(115deg, transparent 56%, rgba(255,196,0,.9) 56.2%,
+                    rgba(255,196,0,.9) 62%, transparent 62.2%),
+    radial-gradient(circle at 85% 10%, rgba(255,196,0,.16), transparent 45%),
+    linear-gradient(180deg,#161616,#111);
+}
+.page-head{padding:56px 6vw 8px}
+.kicker{
+  color:var(--gold);font-weight:900;font-style:italic;
+  letter-spacing:3px;text-transform:uppercase;font-size:.85rem;margin:0;
+}
+h1{
+  font-size:clamp(2.6rem,7vw,4.6rem);font-weight:900;font-style:italic;
+  text-transform:uppercase;line-height:1.02;margin:14px 0;
+}
+h1 span{color:var(--gold)}
+.slogan{color:var(--muted);max-width:560px;line-height:1.65;font-size:1.05rem}
+.hero-actions{display:flex;gap:16px;flex-wrap:wrap;margin-top:30px}
+.btn{
+  display:inline-block;padding:13px 30px;font-weight:900;font-style:italic;
+  text-transform:uppercase;letter-spacing:1px;font-size:.95rem;
+  transform:skewX(-10deg);transition:.2s;
+}
+.btn.primary{background:var(--gold);color:#000}
+.btn.primary:hover{background:var(--gold-dark);transform:skewX(-10deg) translateY(-2px)}
+.btn.outline{border:2px solid #fff;color:#fff}
+.btn.outline:hover{border-color:var(--gold);color:var(--gold);transform:skewX(-10deg) translateY(-2px)}
+
+/* ---------- Stats strip ---------- */
+.strip{
+  display:grid;grid-template-columns:repeat(4,1fr);
+  border-top:1px solid var(--border);border-bottom:1px solid var(--border);
+  background:#0c0c0c;
+}
+.strip-item{padding:26px 10px;text-align:center;border-right:1px solid var(--border)}
+.strip-item:last-child{border-right:0}
+.strip-item strong{
+  display:block;font-size:2rem;font-weight:900;font-style:italic;color:var(--gold);
+}
+.strip-item span{color:var(--muted);text-transform:uppercase;font-size:.78rem;letter-spacing:2px}
+
+/* ---------- Cards ---------- */
+.cards{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+  gap:20px;padding:36px 6vw 10px;
+}
+.cards.trainers{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{
+  background:var(--card);border-left:5px solid var(--gold);
+  padding:26px 24px;position:relative;transition:.2s;
+}
+.card:hover{transform:translateY(-5px);background:#222}
+.card-number{
+  position:absolute;top:14px;right:18px;font-size:2rem;font-weight:900;
+  font-style:italic;color:rgba(255,196,0,.22);
+}
+.card h2{
+  margin:0 0 10px;font-size:1.3rem;font-weight:900;font-style:italic;
+  text-transform:uppercase;
+}
+.desc{color:var(--muted);line-height:1.6;margin:0 0 18px}
+.meta{
+  display:flex;justify-content:space-between;gap:12px;
+  padding:9px 0;border-top:1px solid var(--border);font-size:.95rem;
+}
+.meta span{color:var(--gold);font-weight:800;text-transform:uppercase;font-size:.78rem;letter-spacing:1.5px;padding-top:2px}
+.meta strong{text-align:right;font-weight:600}
+
+.trainer{text-align:center;border-left:0;border-top:5px solid var(--gold)}
+.avatar{
+  width:86px;height:86px;margin:4px auto 16px;border-radius:50%;
+  background:linear-gradient(140deg,var(--gold),var(--gold-dark));
+  color:#000;font-size:1.7rem;font-weight:900;font-style:italic;
+  display:grid;place-items:center;border:3px solid #000;
+  box-shadow:0 0 0 2px var(--gold);
+}
+.specialty{color:var(--gold);font-weight:800;margin:0 0 10px}
+
+.back-row{padding:30px 6vw 56px}
+
+/* ---------- Footer ---------- */
+footer{
+  text-align:center;padding:30px 16px 36px;background:#000;
+  border-top:1px solid var(--border);color:var(--muted);
+}
+footer p{margin:8px 0 0;font-style:italic}
+
+@media(max-width:640px){
+  .topbar{flex-direction:column;gap:12px}
+  .strip{grid-template-columns:repeat(2,1fr)}
+  .hero{padding-top:56px}
+}
